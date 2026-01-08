@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+.pytest_cache/
+
+Thumbs.db
+Desktop.ini
+
+.vscode/
+.idea/
+
+*.log
+
+**/asset_catalog_state.json
+**/asset_catalog_metadata.json
